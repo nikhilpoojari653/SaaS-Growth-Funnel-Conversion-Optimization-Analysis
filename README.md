@@ -5,7 +5,7 @@ This project analyzes the **end-to-end SaaS customer journey** — from acquisit
 The goal is to identify **funnel drop-offs, channel efficiency, and product value realization**, enabling data-driven growth and monetization decisions.
 The dashboard is designed from a **business and product analytics perspective**, similar to how SaaS companies track growth and revenue.
 
-
+<img width="6400" height="3742" alt="Image" src="https://github.com/user-attachments/assets/69fe7906-6e28-45d5-9a7e-3c05e4cae317" />
 
 ## Business Questions Answered
 - Where are users dropping off in the SaaS funnel?
