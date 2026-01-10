@@ -3,8 +3,8 @@
 ## Project Overview
 This project analyzes the **end-to-end SaaS customer journey** — from acquisition to activation, paid conversion, and revenue generation.  
 The goal is to identify **funnel drop-offs, channel efficiency, and product value realization**, enabling data-driven growth and monetization decisions.
-
 The dashboard is designed from a **business and product analytics perspective**, similar to how SaaS companies track growth and revenue.
+
 
 
 ## Business Questions Answered
